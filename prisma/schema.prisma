@@ -1,0 +1,18 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mysql"
+  url      = env("DATABASE_URL")
+}
+
+model tbl_filme {
+  id              Int      @id @default(autoincrement())
+  nome            String   @db.VarChar(100)
+  sinopse         String   @db.Text
+  duracao         DateTime @db.Time(0)
+  data_lancamento DateTime @db.Date
+  foto_capa       String?  @db.VarChar(200)
+  valor_unitario  Decimal? @db.Decimal(5, 2)
+}
