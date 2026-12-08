@@ -1,0 +1,154 @@
+{
+  "info": {
+    "_postman_id": "e0a10eb5-bd37-4a72-b2ea-199da9e60afe",
+    "name": "UniFECAF Flix",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "53788686",
+    "_collection_link": "https://go.postman.co/collection/53788686-e0a10eb5-bd37-4a72-b2ea-199da9e60afe?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Listar todos os filmes",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/filme",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "filme"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Buscar filme por ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/filme/3",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "filme",
+            "3"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Buscar ID inexistente",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/filme/99",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "filme",
+            "99"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Buscar ID inválido",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/filme/abc",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "filme",
+            "abc"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Filtrar por nome",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/filtro/filme?nome=elite",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "filtro",
+            "filme"
+          ],
+          "query": [
+            {
+              "key": "nome",
+              "value": "elite"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Filtrar pela sinopse",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/filtro/filme?nome=sertão",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "filtro",
+            "filme"
+          ],
+          "query": [
+            {
+              "key": "nome",
+              "value": "sertão"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Filtrar sem parâmetro",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/filtro/filme",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "filtro",
+            "filme"
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8080/v1/controle-filmes"
+    }
+  ]
+}
